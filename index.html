@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Weather App with Persistence</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div class="container">
+        <h1>Weather Dashboard</h1>
+        <div class="search-box">
+            <input type="text" id="city-input" placeholder="Search city..." spellcheck="false">
+            <button id="search-btn">
+                <svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+            </button>
+        </div>
+
+        <div class="error-message" id="error-txt">City not found.</div>
+
+        <div class="weather-info" id="weather-display">
+            <img src="" alt="Weather Icon" class="weather-icon" id="weather-img">
+            <h2 class="temp" id="temp-txt">--°C</h2>
+            <h3 class="city" id="city-txt">--</h3>
+            <p class="description" id="desc-txt">--</p>
+            
+            <div class="details">
+                <div class="col">
+                    <svg viewBox="0 0 24 24"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0zM12 20a6 6 0 1 0-4.24-1.76A6 6 0 0 0 12 20z"/></svg>
+                    <div>
+                        <p id="humidity-txt">--%</p>
+                        <span>Humidity</span>
+                    </div>
+                </div>
+                <div class="col">
+                    <svg viewBox="0 0 24 24"><path d="M2 13h12a3 3 0 0 0 0-6H3v2h11a1 1 0 0 1 0 2H2v2zm0-5h2V6H2v2zm0 10h17a3 3 0 0 0 0-6h-1v2h1a1 1 0 0 1 0 2H2v2z"/></svg>
+                    <div>
+                        <p id="wind-txt">-- km/h</p>
+                        <span>Wind Speed</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
